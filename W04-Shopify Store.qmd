@@ -165,7 +165,7 @@ One important lesson is the value of having a clearly defined target customer. B
 
 The published HTML version of this assignment is available at:
 
-<https://yourusername.github.io/ITP-Assign2/>
+<https://kebachez.github.io/ITP-W04-Shopify-Store/>
 
 ## GitHub Repository
 
