@@ -1,0 +1,174 @@
+---
+title: "ITP-Shopify Store - Assignment 2 - Store Concept and Initial Shopify Setup"
+author: "Kevin Bachez"
+date: today
+format:
+  html:
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    code-link: true
+    embed-resources: true
+    theme: cosmo
+    code-tools: true
+    code-overflow: wrap
+editor: visual
+execute:
+  freeze: auto
+---
+
+# Introduction
+
+The purpose of this assignment is to create a practice Shopify store by developing a retail concept, identifying a target customer, organizing product categories, and completing the initial Shopify setup.
+
+> **Note:** This Shopify store is a practice prototype created for educational purposes only. It does not process real payments or conduct real transactions.
+
+# Store Name and Concept
+
+## Store Name
+
+**2C Studios LV**
+
+## Store Concept
+
+2C Studios LV is a Christian lifestyle and apparel brand that creates modern clothing and accessories inspired by faith. The brand combines clean, minimalist streetwear with Biblical messages that encourage people to share their faith in everyday life. Rather than focusing only on clothing, the store also offers products that support Bible study, prayer, and Christian living.
+
+The goal of the brand is to provide products that are meaningful, high quality, and easy to wear every day. Every design reflects Christian values while maintaining a modern appearance that appeals to today's generation.
+
+::: {.callout-tip}
+## Brand Mission
+
+**To inspire people to live boldly for Christ by creating modern apparel and lifestyle products that reflect faith, hope, and purpose.**
+:::
+
+# Target Customer
+
+The primary target customers for 2C Studios LV are Christians between the ages of 16 and 35. This audience includes:
+
+- High school students
+- College students
+- Young professionals
+- Church members
+- Youth group leaders
+- Young families
+
+These customers enjoy shopping online and are active on social media platforms where they discover new brands and products. They appreciate clothing that reflects their beliefs while remaining fashionable and comfortable for everyday wear.
+
+Many customers are involved in church activities, conferences, retreats, Bible studies, worship nights, and community events. They are interested in brands that align with their values and provide products that encourage faith and positive conversations.
+
+::: {.callout-note}
+## Customer Profile
+
+**Age**
+
+16–35 years old
+
+**Lifestyle**
+
+- Faith-centered
+- Community oriented
+- Active in church
+- Social media users
+- Online shoppers
+
+**Shopping Behavior**
+
+- Shops primarily online
+- Values quality over quantity
+- Purchases meaningful products
+- Enjoys modern, minimalist designs
+- Looks for brands that reflect personal beliefs
+:::
+
+# Product Category Plan
+
+The store will include several product categories designed to appeal to its target audience.
+
+| Product Category | Description |
+|:-----------------|:------------|
+| **T-Shirts** | Christian graphic T-shirts featuring Bible verses, inspirational quotes, and minimalist artwork. |
+| **Hoodies & Sweatshirts** | Comfortable apparel designed for everyday wear, church events, and conferences. |
+| **Hats & Accessories** | Hats, beanies, tote bags, and other accessories with simple Christian branding. |
+| **Stickers & Decals** | Vinyl stickers for laptops, water bottles, notebooks, and phone cases. |
+| **Journals & Devotionals** | Prayer journals, Bible study notebooks, and Christian planners for spiritual growth. |
+
+The apparel categories represent the primary products of the store, while accessories and journals provide additional purchasing opportunities and help create a complete Christian lifestyle brand.
+
+::: {.callout-important}
+## Retail Strategy
+
+The product mix includes both higher-priced apparel and lower-priced accessories. This strategy allows customers to purchase products at different price points while encouraging additional purchases during the shopping experience.
+:::
+
+# Initial Shopify Setup Evidence
+
+The screenshots below provide evidence of the initial Shopify setup for **2C Studios LV**. During the setup process, I created the store, explored the Shopify admin dashboard, selected a theme, and began customizing the homepage. These steps established the foundation for building a professional online retail store.
+
+::: {.panel-tabset}
+
+## Shopify Admin Area
+
+The Shopify Admin dashboard is the central location for managing products, orders, customers, analytics, and online store settings.
+
+> **Insert your Shopify Admin screenshot below.**
+
+![](Shopify%20Admin%20area.png)
+
+## Selected Theme
+
+For this project, I selected a Shopify theme that provides a clean, modern appearance and is easy for customers to navigate. A simple design allows the products and brand identity to stand out while creating a positive shopping experience.
+
+> **Insert your Shopify Theme screenshot below.**
+
+![](Selected%20Theme.png)
+
+## Homepage Draft
+
+The homepage introduces customers to the brand and highlights featured collections. During the customization process, I adjusted the homepage layout, images, colors, and navigation to reflect the identity of **2C Studios LV**.
+
+> **Insert your Homepage or Theme Customization screenshot below.**
+
+![](Homepage%20draft.png)
+
+:::
+
+# Retail Logic Behind My Store
+
+A successful retail store begins with understanding its customers and creating an enjoyable shopping experience. The overall retail strategy for **2C Studios LV** is to build a brand that is easy to recognize, simple to navigate, and focused on meaningful products.
+
+The homepage is designed to communicate the brand's mission immediately while directing customers toward featured collections. Organizing products into categories such as apparel, accessories, and journals helps shoppers quickly find what they are looking for. Clear navigation and consistent branding improve usability and encourage customers to continue exploring the store.
+
+Another important retail decision is offering products at multiple price points. Apparel serves as the primary revenue category, while stickers, journals, and accessories provide affordable options that may increase average order value through additional purchases.
+
+::: {.callout-note}
+## Retail Decisions
+
+The following retail decisions influenced the design of my Shopify store:
+
+- Clean and modern homepage
+- Easy product navigation
+- Consistent Christian branding
+- Multiple product price points
+- Mobile-friendly shopping experience
+- Simple checkout process
+:::
+
+# Connection to CPP Farm Store
+
+Although **2C Studios LV** and the **CPP Farm Store** sell different products, many of the same retail principles apply to both businesses. Creating this Shopify prototype helped me understand how branding, product organization, and customer experience influence an online store's success.
+
+One important lesson is the value of having a clearly defined target customer. By understanding customer needs and shopping behavior, retailers can organize products into meaningful categories and create a homepage that guides visitors through the shopping experience. This same approach could improve the CPP Farm Store's online presence by making it easier for customers to discover products and navigate the website.
+
+# Appendix
+
+## GitHub Pages
+
+The published HTML version of this assignment is available at:
+
+<https://yourusername.github.io/ITP-Assign2/>
+
+## GitHub Repository
+
+The GitHub repository for this assignment is available at:
+
+<https://github.com/kebachez/ITP-W04-Shopify-Store.git>
